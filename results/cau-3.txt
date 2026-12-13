@@ -1,0 +1,22 @@
+CÂU 3 · HỌC PHÍ TẠM DỪNG
+Thử A — bật Học phí, rồi để chương trình dừng khi queue rỗng.
+[Học phí] Đang đọc queue lab-7cdd75.c3.hoc-phi
+[Học phí] Đã ACK 0 thông báo.
+Queue Học phí vẫn được bind. Consumer đang chạy: 0.
+[Đăng ký] Phát da9c04c9-18fa-4090-8ff0-51fcc21d27ae | SV001 / CT101 / 2 TC
+[Đăng ký] Phát 27f7ddca-08ae-4ec9-9788-559c544e90ed | SV001 / CT102 / 2 TC
+[Đăng ký] Phát c88bc1f1-f34c-4c20-9cf4-c427ebb704de | SV001 / CT103 / 2 TC
+[Đăng ký] Phát f168e843-3ab4-4379-a603-6832419c102b | SV001 / CT104 / 2 TC
+[Đăng ký] Phát 82026466-21d3-4131-8ea9-a0638efc3ff1 | SV001 / CT105 / 2 TC
+RabbitMQ báo 5 thông báo đang chờ trước khi bật lại Học phí.
+[Học phí] Đang đọc queue lab-7cdd75.c3.hoc-phi
+[Học phí] da9c04c9-18fa-4090-8ff0-51fcc21d27ae | SV001 / CT101 | +1.000.000 đ | tổng 1.000.000 đ
+[Học phí] 27f7ddca-08ae-4ec9-9788-559c544e90ed | SV001 / CT102 | +1.000.000 đ | tổng 2.000.000 đ
+[Học phí] c88bc1f1-f34c-4c20-9cf4-c427ebb704de | SV001 / CT103 | +1.000.000 đ | tổng 3.000.000 đ
+[Học phí] f168e843-3ab4-4379-a603-6832419c102b | SV001 / CT104 | +1.000.000 đ | tổng 4.000.000 đ
+[Học phí] 82026466-21d3-4131-8ea9-a0638efc3ff1 | SV001 / CT105 | +1.000.000 đ | tổng 5.000.000 đ
+[Học phí] Đã ACK 5 thông báo.
+
+Thử B — chỉ queue Email đã bind khi phát. Queue Học phí được bind sau.
+[Đăng ký] Phát 16632e35-d228-46f2-b025-8fa9175366d3 | SV001 / CT106 / 2 TC
+RabbitMQ báo 0 thông báo trong queue Học phí vừa bind.

@@ -1,0 +1,11 @@
+CÂU 2 · BA CONSUMER DÙNG MỘT HÀNG ĐỢI
+RabbitMQ báo 3 consumer đang cùng đọc queue chung.
+[Đăng ký] Phát 42bded35-4158-4a0b-b64f-53147bf1ae64 | SV001 / CT101 / 3 TC
+[Email] Đang đọc queue lab-3a470b.c2.chung
+[Email] 42bded35-4158-4a0b-b64f-53147bf1ae64 | Đã gửi email cho sinh viên SV001 về môn CT101.
+[Email] Đã ACK 1 thông báo.
+[Học phí] Đang đọc queue lab-3a470b.c2.chung
+[Học phí] Đã ACK 0 thông báo.
+[TKB] Đang đọc queue lab-3a470b.c2.chung
+[TKB] Đã ACK 0 thông báo.
+Đối chiếu: chỉ 1/3 chương trình xử lý thông báo đó.

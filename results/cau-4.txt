@@ -1,0 +1,13 @@
+CÂU 4 · THÊM THỐNG KÊ SĨ SỐ
+Thêm queue Thống kê và bind vào exchange hiện có.
+Cùng chạy dang_ky.py enroll như trước.
+[Đăng ký] Phát 322f6b71-e754-4c70-bff4-0906d4632e24 | SV001 / CT101 / 3 TC
+[Đăng ký] Phát afa2d184-7e8e-4b07-ac87-91016d5f7681 | SV002 / CT101 / 3 TC
+[Email] Đang đọc queue lab-3bfc8a.c4.email
+[Email] 322f6b71-e754-4c70-bff4-0906d4632e24 | Đã gửi email cho sinh viên SV001 về môn CT101.
+[Email] afa2d184-7e8e-4b07-ac87-91016d5f7681 | Đã gửi email cho sinh viên SV002 về môn CT101.
+[Email] Đã ACK 2 thông báo.
+[Thống kê] Đang đọc queue lab-3bfc8a.c4.thong-ke
+[Thống kê] 322f6b71-e754-4c70-bff4-0906d4632e24 | Môn CT101 có 1 SV.
+[Thống kê] afa2d184-7e8e-4b07-ac87-91016d5f7681 | Môn CT101 có 2 SV.
+[Thống kê] Đã ACK 2 thông báo.

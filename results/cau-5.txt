@@ -1,0 +1,17 @@
+CÂU 5 · GỬI LẠI CÙNG THÔNG BÁO
+Cùng gửi một đăng ký 3 tín chỉ đến hai cách tính.
+[Đăng ký] Phát c96e3b61-07fd-4368-b7cb-1bd71866c28e | SV001 / CT101 / 3 TC
+[Học phí] Đang đọc queue lab-1dec3e.c5.hoc-phi
+[Học phí] c96e3b61-07fd-4368-b7cb-1bd71866c28e | SV001 / CT101 | +1.500.000 đ | tổng 1.500.000 đ
+[Học phí] Đã ACK 1 thông báo.
+Phát lại JSON đã lưu, rồi bật Học phí với cùng tệp SQLite.
+[Đăng ký] Gửi lại c96e3b61-07fd-4368-b7cb-1bd71866c28e | SV001 / CT101 / 3 TC
+[Học phí] Đang đọc queue lab-1dec3e.c5.hoc-phi
+[Học phí] c96e3b61-07fd-4368-b7cb-1bd71866c28e | SV001 / CT101 | Bỏ qua thông báo trùng | tổng 1.500.000 đ
+[Học phí] Đã ACK 1 thông báo.
+
+Đối chiếu với chế độ luôn cộng mỗi lần nhận.
+[Học phí cộng mỗi lần] Đang đọc queue lab-1dec3e.c5.cong-moi-lan
+[Học phí cộng mỗi lần] c96e3b61-07fd-4368-b7cb-1bd71866c28e | SV001 / CT101 | +1.500.000 đ | tổng 1.500.000 đ
+[Học phí cộng mỗi lần] c96e3b61-07fd-4368-b7cb-1bd71866c28e | SV001 / CT101 | +1.500.000 đ | tổng 3.000.000 đ
+[Học phí cộng mỗi lần] Đã ACK 2 thông báo.

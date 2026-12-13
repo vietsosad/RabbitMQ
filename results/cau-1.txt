@@ -1,0 +1,13 @@
+CÂU 1 · BA HÀNG ĐỢI RIÊNG
+RabbitMQ báo cả ba consumer sẵn sàng trên ba queue riêng.
+[Đăng ký] Phát 55d9733f-5f55-40e9-8ab1-c5e18981c215 | SV001 / CT101 / 3 TC
+[Email] Đang đọc queue lab-5770e4.c1.email
+[Email] 55d9733f-5f55-40e9-8ab1-c5e18981c215 | Đã gửi email cho sinh viên SV001 về môn CT101.
+[Email] Đã ACK 1 thông báo.
+[Học phí] Đang đọc queue lab-5770e4.c1.hoc-phi
+[Học phí] 55d9733f-5f55-40e9-8ab1-c5e18981c215 | SV001 / CT101 | +1.500.000 đ | tổng 1.500.000 đ
+[Học phí] Đã ACK 1 thông báo.
+[TKB] Đang đọc queue lab-5770e4.c1.thoi-khoa-bieu
+[TKB] 55d9733f-5f55-40e9-8ab1-c5e18981c215 | Sinh viên SV001 có các môn: CT101.
+[TKB] Đã ACK 1 thông báo.
+Đối chiếu: 3/3 chương trình xử lý cùng một mã thông báo.
